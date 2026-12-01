@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="354" viewBox="0 0 1200 354" role="img" aria-labelledby="title desc">
+  <title id="title">System architecture</title>
+  <desc id="desc">Sourced traces reporting back to independent origins. Tickwire displays the count and links to receipts. The separate hardware project is an Ising machine with eight coupled spin oscillators and one reference oscillator.</desc>
+  <defs>
+    <linearGradient id="highlight" x2=".88" y2="1">
+      <stop stop-color="#202a19"/><stop offset="1" stop-color="#0c100a"/>
+    </linearGradient>
+    <pattern id="ticks" width="10" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 0v5" stroke="#44503c" stroke-width="2"/>
+    </pattern>
+    <pattern id="core-pins" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M2 0v6" stroke="#899b7a" stroke-width="2"/>
+    </pattern>
+    <path id="bus-a" d="M289 121h37l18 20h65m-120 0h120m-120 20h37l18-20"/>
+    <path id="bus-b" d="M750 141h106"/>
+    <g id="clock-ring" fill="none" stroke="#b7ee7f" stroke-width="1.8">
+      <circle r="7"/><path d="M-3.5 1H-1v-3h3v3h2"/>
+    </g>
+    <style>
+      .sans { font-family: Arial, Helvetica, sans-serif }
+      .mono { font-family: ui-monospace, Consolas, 'Courier New', monospace; letter-spacing: 1px }
+      .node-title { font-size: 35px; font-weight: 700; letter-spacing: -1.5px }
+      .tag { font-size: 19px; fill: #a6b09d }
+      .packet { animation: packet 3.4s linear infinite }
+      .packet-b { animation-delay: -1.55s }
+      .packet-c { animation-delay: -.8s }
+      .sample { animation: sample 3.4s ease-in-out infinite alternate }
+      @keyframes packet { to { stroke-dashoffset: -150 } }
+      @keyframes sample { from { opacity: .3 } to { opacity: 1 } }
+      @media (prefers-reduced-motion: reduce) { .packet,.sample { animation: none } }
+      @media (max-width: 500px) { .node-title { font-size: 40px } .tag { font-size: 21px } }
+    </style>
+  </defs>
+  <rect width="1200" height="354" fill="#050505"/>
+  <path d="M46 1h1108" stroke="#343a30"/>
+  <g class="sans" font-family="Arial,Helvetica,sans-serif" fill="#e8eae3">
+    <text x="44" y="63" font-size="49" font-weight="700" letter-spacing="-2.6">System architecture</text>
+    <rect x="975" y="49" width="179" height="6" fill="url(#ticks)"/>
+    <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <use xlink:href="#bus-a" stroke="#516044" stroke-width="2"/>
+      <use xlink:href="#bus-b" stroke="#61764d" stroke-width="2"/>
+      <g stroke="#c2ff4a" stroke-width="4" stroke-dasharray="3 147">
+        <path class="packet" d="M289 121h37l18 20h65"/>
+        <path class="packet packet-c" d="M289 161h37l18-20h65"/>
+        <use class="packet packet-b" xlink:href="#bus-b"/>
+      </g>
+      <path d="m398 135 9 6-9 6m447-12 9 6-9 6" stroke="#aeca91" stroke-width="2"/>
+    </g>
+    <rect x="46" y="92" width="243" height="112" rx="2" fill="#0d100d" stroke="#3e473b"/>
+    <rect x="410" y="92" width="340" height="112" rx="2" fill="url(#highlight)" stroke="#839a68"/>
+    <rect x="857" y="92" width="297" height="112" rx="2" fill="#0d100d" stroke="#3e473b"/>
+    <path d="M410 108V92h17m306 112h17v-16" fill="none" stroke="#c2ff4a" stroke-width="3"/>
+    <g fill="none" stroke="#9ba694" stroke-width="2">
+      <path d="M250 108h18v18h-18Zm-5 5v18h18m-23-13v18h18"/>
+      <path d="M1104 124h5l4-12 4 20 4-12h11"/>
+    </g>
+    <g transform="translate(701 108)" fill="none" stroke="#c2ff4a" stroke-width="2">
+      <path d="m0 6 11-5 11 5-11 5Zm0 6 11 5 11-5m-22 6 11 5 11-5"/>
+    </g>
+    <g font-size="35" font-weight="700">
+      <text class="node-title" x="66" y="148">Sources</text>
+      <text class="node-title" x="433" y="148">Sourced</text>
+      <text class="node-title" x="878" y="148">Tickwire</text>
+    </g>
+    <g font-size="19" fill="#a6b09d">
+      <text class="tag" x="67" y="181">News reports</text>
+      <text class="tag" x="434" y="181">Verification engine</text>
+      <text class="tag" x="879" y="181">Badges and receipts</text>
+    </g>
+    <path d="M46 235h1108" stroke="#343a30"/>
+    <g transform="translate(46 263)">
+      <path d="M10 0h32v7H10Zm0 45h32v7H10Z" fill="url(#core-pins)"/>
+      <path d="M0 10h7v32H0Zm45 0h7v32h-7Z" fill="none" stroke="#687660" stroke-dasharray="3 4" stroke-width="2"/>
+      <rect x="6" y="6" width="40" height="40" rx="3" fill="#161c13" stroke="#a6b597" stroke-width="1.8"/>
+      <path d="M15 15h22v22H15Zm6 6h10v10H21Z" fill="none" stroke="#c2ff4a" stroke-width="1.6"/>
+    </g>
+    <text x="118" y="281" class="mono" font-size="15" fill="#9da696">SILICON</text>
+    <text x="116" y="314" font-size="32" font-weight="700" letter-spacing="-1.2">Ising machine</text>
+    <text x="396" y="291" class="tag" font-size="19">Eight coupled rings + one reference</text>
+    <g transform="translate(791 283)">
+      <g fill="none" stroke="#65765b" stroke-width="1.6">
+        <path d="M0 0h15m16 0h12m16 0h12m16 0h12m16 0h12m16 0h12m16 0h12m16 0h12m16 0h15"/>
+        <path d="M0 0v21h250V0h-11"/><path d="M250 0h58m22 0h25" stroke-dasharray="3 4"/>
+      </g>
+      <use xlink:href="#clock-ring" x="23"/><use xlink:href="#clock-ring" x="51"/>
+      <use xlink:href="#clock-ring" x="79"/><use xlink:href="#clock-ring" x="107"/>
+      <use xlink:href="#clock-ring" x="135"/><use xlink:href="#clock-ring" x="163"/>
+      <use xlink:href="#clock-ring" x="191"/><use xlink:href="#clock-ring" x="219"/>
+      <circle class="sample" cx="319" r="10" fill="none" stroke="#d1d8c9" stroke-width="1.7"/>
+      <path d="M313 1h4v-4h4v4h4" fill="none" stroke="#d1d8c9" stroke-width="1.5"/>
+    </g>
+  </g>
+</svg>

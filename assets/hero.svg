@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Ryan Hasenfratz</title>
+  <desc id="desc">Verification tools, news software and experimental silicon. Light travels around the traces of an isometric chip and its signal repeats on an oscilloscope.</desc>
+  <defs>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0V26" fill="none" stroke="#252a23" stroke-width="0.8"/>
+      <circle r="1.05" fill="#68765c"/>
+    </pattern>
+    <radialGradient id="field">
+      <stop stop-color="#2a3e19"/><stop offset=".62" stop-color="#10160c"/><stop offset="1" stop-color="#050505"/>
+    </radialGradient>
+    <linearGradient id="fade">
+      <stop offset=".36" stop-color="black"/><stop offset=".65" stop-color="white"/><stop offset="1" stop-color="#999"/>
+    </linearGradient>
+    <mask id="field-mask"><rect width="1200" height="320" fill="url(#fade)"/></mask>
+    <clipPath id="first-line"><rect x="40" y="50" width="600" height="112"/></clipPath>
+    <clipPath id="second-line"><rect x="40" y="146" width="612" height="102"/></clipPath>
+    <path id="die-outline" d="M-98-123H98L123-98V98L98 123H-98L-123 98V-98Z"/>
+    <path id="pins" fill="none" d="M-98-129v-15m14 15v-21m14 21v-16m14 16v-21m14 21v-16m14 16v-21m14 21v-16m14 16v-21m14 21v-16m14 16v-21m14 21v-16m14 16v-21m14 21v-16m14 16v-21m14 21v-16"/>
+    <g id="tracks" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-82-111v23l18 18v17h12m-16-58v18l16 16v13m-2-47v22l14 14v8m0-44v16l15 15v20m0-51v10l15 15v22m0-47v10L8-83v23m15-51v24l-5 5v21m19-50v35l-8 8v9m22-52v42l-9 9m23-51v29l13 13v20m1-62v23l12 12v17m2-52v16l15 15v13" stroke="#61774d" stroke-width="1.4"/>
+      <path d="M-92-111v30l18 18v17l10 10h9m37-75v15l15 15v19m62-49v35l13 13v16" stroke="#a9ca86" stroke-width="2"/>
+      <path d="M-92-111v30l18 18v17l10 10h9m37-75v15l15 15v19m62-49v35l13 13v16" class="trace" stroke="#ceff70" stroke-width="4" stroke-dasharray="12 160"/>
+      <g fill="#c2ff4a"><circle cx="-55" cy="-36" r="2.4"/><circle cx="-3" cy="-62" r="2.4"/></g>
+    </g>
+    <path id="wave" d="M0 0h16v-13h19V0h19v-13h19V0h19v-13h19V0h19v-13h19V0h19v-13h19V0h19v-13h19V0h16"/>
+    <style>
+      .name { font-family: Arial, Helvetica, sans-serif; font-weight: 700; letter-spacing: -5.5px }
+      .mono { font-family: ui-monospace, Consolas, 'Courier New', monospace; letter-spacing: 1.6px }
+      .line-a { animation: reveal-a 13s ease both infinite }
+      .line-b { animation: reveal-b 13s ease both infinite }
+      .caption { animation: caption-in 13s ease both infinite }
+      .trace { animation: travel 3.8s linear infinite }
+      .wave-light { animation: travel 3.2s linear infinite }
+      .mesh { animation: mesh-light 7s ease-in-out infinite alternate }
+      @keyframes reveal-a { 0%,78%,92%,100% { transform: translateY(0); opacity: 1 } 85% { transform: translateY(13px); opacity: .6 } }
+      @keyframes reveal-b { 0%,80%,95%,100% { transform: translateY(0); opacity: 1 } 87% { transform: translateY(20px); opacity: .6 } }
+      @keyframes caption-in { 0%,83%,98%,100% { opacity: 1 } 90% { opacity: .58 } }
+      @keyframes travel { to { stroke-dashoffset: -172 } }
+      @keyframes mesh-light { from { opacity: .40 } to { opacity: .68 } }
+      @media (prefers-reduced-motion: reduce) { .line-a,.line-b,.caption,.trace,.wave-light,.mesh { animation: none } }
+    </style>
+  </defs>
+  <rect width="1200" height="320" fill="#050505"/>
+  <ellipse cx="916" cy="140" rx="322" ry="186" fill="url(#field)"/>
+  <rect class="mesh" width="1200" height="320" fill="url(#grid)" mask="url(#field-mask)" opacity=".53"/>
+  <g fill="none" stroke="#47543b" stroke-width="1.4">
+    <path d="M614 39h17m-8.5-8.5v17m515-8h17m-8.5-8.5v17M614 240h17m-8.5-8.5v17m515-8h17m-8.5-8.5v17"/>
+    <path d="M681 222l54-26h39m302-135h23l49-24" stroke-dasharray="3 5"/>
+  </g>
+  <g transform="translate(906 155) matrix(1 .41 -1 .41 0 0)">
+    <g stroke="#778670" stroke-width="4">
+      <use xlink:href="#pins"/><use xlink:href="#pins" transform="rotate(90)"/>
+      <use xlink:href="#pins" transform="rotate(180)"/><use xlink:href="#pins" transform="rotate(270)"/>
+    </g>
+    <use xlink:href="#die-outline" fill="#0c0e0c" stroke="#60725c" stroke-width="2"/>
+  </g>
+  <g transform="translate(906 144) matrix(1 .41 -1 .41 0 0)">
+    <use xlink:href="#die-outline" fill="#1a2018" stroke="#a8b49e" stroke-width="2.5"/>
+    <use xlink:href="#die-outline" transform="scale(.94)" fill="#10150e" stroke="#6a7e5b" stroke-width="1.5"/>
+    <use xlink:href="#tracks"/><use xlink:href="#tracks" transform="rotate(90)"/>
+    <use xlink:href="#tracks" transform="rotate(180)"/><use xlink:href="#tracks" transform="rotate(270)"/>
+    <rect x="-51" y="-51" width="102" height="102" rx="5" fill="#222c1a" stroke="#9eb88b" stroke-width="2"/>
+    <g fill="none" stroke="#c2ff4a" stroke-width="3" stroke-linejoin="round">
+      <path d="M-37-37H37V37H-37Z" opacity=".36"/><path d="M-27-27H27V27H-27Z" opacity=".63"/>
+      <path d="M-17-17H17V17H-17Z"/><path class="trace" d="M-37-37H37V37H-37Z" stroke-dasharray="18 154" stroke-width="5"/>
+    </g>
+    <rect x="-6" y="-6" width="12" height="12" fill="#e1ffab"/>
+  </g>
+  <g fill="#e8eae3" font-family="Arial,Helvetica,sans-serif">
+    <g transform="translate(46 30)" fill="#c2ff4a">
+      <path d="M0 14V9h6V4h6V0h4v7h-6v5H4v2Z"/>
+      <text class="mono" x="29" y="13" font-size="16" font-weight="700" fill="#c6cabe">HARDWARE / SOFTWARE</text>
+    </g>
+    <g clip-path="url(#first-line)"><text x="40" y="134" class="name line-a" font-size="108" font-weight="700">Ryan</text></g>
+    <g clip-path="url(#second-line)"><text x="40" y="232" class="name line-b" font-size="108" font-weight="700">Hasenfratz<tspan fill="#c2ff4a">.</tspan></text></g>
+    <text class="caption" x="47" y="282" font-size="22" fill="#aeb4a6">Verification tools, news software and experimental silicon.</text>
+  </g>
+  <g fill="none" stroke-linejoin="round" transform="translate(901 281)">
+    <path d="M0 0h241" stroke="#34402b" stroke-dasharray="2 5"/>
+    <use xlink:href="#wave" stroke="#6a8851" stroke-width="1.7"/>
+    <use class="wave-light" xlink:href="#wave" stroke="#c2ff4a" stroke-width="2.5" stroke-dasharray="24 148"/>
+  </g>
+  <text class="mono" x="685" y="281" fill="#a3b48f" font-size="14">RING OSCILLATOR</text>
+</svg>
