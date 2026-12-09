@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
   <title id="title">GitHub activity · Ryan Hasenfratz</title>
-  <desc id="desc">122 commits by Ryan-hasi on the default branches of 4 owned public repositories · forks excluded, from 09 Jun 2026 through 07 Dec 2026 UTC. Primary languages ranked by number of repositories: JavaScript (2), Python (1), Verilog (1). Latest published release: None published.</desc>
+  <desc id="desc">123 commits by Ryan-hasi on the default branches of 4 owned public repositories · forks excluded, from 10 Jun 2026 through 08 Dec 2026 UTC. Primary languages ranked by number of repositories: JavaScript (2), Python (1), Verilog (1). Latest published release: None published.</desc>
   <style>
     text{font-family:Arial,Helvetica,sans-serif;fill:#f0f1e9}
     .label,.date{font-family:ui-monospace,Consolas,monospace;fill:#b6bcb0}
@@ -16,43 +16,43 @@
   <rect width="1200" height="360" fill="#050505"/>
   <path d="M42 1h1116 M42 250h1116" stroke="#384036"/>
   <text class="label" x="44" y="48">GITHUB ACTIVITY</text>
-  <text class="date" x="1154" y="48" text-anchor="end">08 DEC 2026 UTC</text>
-  <text x="41" y="157" font-size="98" font-weight="700" letter-spacing="-6">122</text>
+  <text class="date" x="1154" y="48" text-anchor="end">09 DEC 2026 UTC</text>
+  <text x="41" y="157" font-size="98" font-weight="700" letter-spacing="-6">123</text>
   <text class="value" x="46" y="199">Authored commits</text>
   <text class="label large" x="46" y="228">26 WEEKS · DEFAULT BRANCHES</text>
   <text class="label small" x="46" y="232">26 WEEKS</text>
   <g clip-path="url(#plot)">
     <path d="M462 96h695 M462 145h695" fill="none" stroke="#283024" stroke-dasharray="3 7"/>
-    <g><title>09 Jun: 0 commits</title><path d="M462 195h15" stroke="#526045"/></g>
-    <g><title>16 Jun: 0 commits</title><path d="M489 195h15" stroke="#526045"/></g>
-    <g><title>23 Jun: 0 commits</title><path d="M516 195h15" stroke="#526045"/></g>
-    <g><title>30 Jun: 0 commits</title><path d="M543 195h15" stroke="#526045"/></g>
-    <g><title>07 Jul: 25 commits</title><path d="M570 195h15" stroke="#526045"/><rect x="570" y="161" width="15" height="33" fill="#c2ff4a"/></g>
-    <g><title>14 Jul: 0 commits</title><path d="M597 195h15" stroke="#526045"/></g>
-    <g><title>21 Jul: 74 commits</title><path d="M624 195h15" stroke="#526045"/><rect x="624" y="96" width="15" height="98" fill="#c2ff4a"/></g>
-    <g><title>28 Jul: 2 commits</title><path d="M651 195h15" stroke="#526045"/><rect x="651" y="191" width="15" height="3" fill="#c2ff4a"/></g>
-    <g><title>04 Aug: 0 commits</title><path d="M678 195h15" stroke="#526045"/></g>
-    <g><title>11 Aug: 0 commits</title><path d="M705 195h15" stroke="#526045"/></g>
-    <g><title>18 Aug: 2 commits</title><path d="M732 195h15" stroke="#526045"/><rect x="732" y="191" width="15" height="3" fill="#c2ff4a"/></g>
-    <g><title>25 Aug: 8 commits</title><path d="M759 195h15" stroke="#526045"/><rect x="759" y="183" width="15" height="11" fill="#c2ff4a"/></g>
-    <g><title>01 Sept: 0 commits</title><path d="M786 195h15" stroke="#526045"/></g>
-    <g><title>08 Sept: 6 commits</title><path d="M813 195h15" stroke="#526045"/><rect x="813" y="186" width="15" height="8" fill="#c2ff4a"/></g>
-    <g><title>15 Sept: 0 commits</title><path d="M840 195h15" stroke="#526045"/></g>
-    <g><title>22 Sept: 1 commits</title><path d="M867 195h15" stroke="#526045"/><rect x="867" y="193" width="15" height="1" fill="#c2ff4a"/></g>
-    <g><title>29 Sept: 0 commits</title><path d="M894 195h15" stroke="#526045"/></g>
-    <g><title>06 Oct: 0 commits</title><path d="M921 195h15" stroke="#526045"/></g>
-    <g><title>13 Oct: 0 commits</title><path d="M948 195h15" stroke="#526045"/></g>
-    <g><title>20 Oct: 0 commits</title><path d="M975 195h15" stroke="#526045"/></g>
-    <g><title>27 Oct: 0 commits</title><path d="M1002 195h15" stroke="#526045"/></g>
-    <g><title>03 Nov: 0 commits</title><path d="M1029 195h15" stroke="#526045"/></g>
-    <g><title>10 Nov: 0 commits</title><path d="M1056 195h15" stroke="#526045"/></g>
-    <g><title>17 Nov: 0 commits</title><path d="M1083 195h15" stroke="#526045"/></g>
-    <g><title>24 Nov: 0 commits</title><path d="M1110 195h15" stroke="#526045"/></g>
-    <g><title>01 Dec: 4 commits</title><path d="M1137 195h15" stroke="#526045"/><rect x="1137" y="189" width="15" height="5" fill="#c2ff4a"/></g>
+    <g><title>10 Jun: 0 commits</title><path d="M462 195h15" stroke="#526045"/></g>
+    <g><title>17 Jun: 0 commits</title><path d="M489 195h15" stroke="#526045"/></g>
+    <g><title>24 Jun: 0 commits</title><path d="M516 195h15" stroke="#526045"/></g>
+    <g><title>01 Jul: 0 commits</title><path d="M543 195h15" stroke="#526045"/></g>
+    <g><title>08 Jul: 25 commits</title><path d="M570 195h15" stroke="#526045"/><rect x="570" y="160" width="15" height="34" fill="#c2ff4a"/></g>
+    <g><title>15 Jul: 1 commits</title><path d="M597 195h15" stroke="#526045"/><rect x="597" y="193" width="15" height="1" fill="#c2ff4a"/></g>
+    <g><title>22 Jul: 73 commits</title><path d="M624 195h15" stroke="#526045"/><rect x="624" y="96" width="15" height="98" fill="#c2ff4a"/></g>
+    <g><title>29 Jul: 2 commits</title><path d="M651 195h15" stroke="#526045"/><rect x="651" y="191" width="15" height="3" fill="#c2ff4a"/></g>
+    <g><title>05 Aug: 0 commits</title><path d="M678 195h15" stroke="#526045"/></g>
+    <g><title>12 Aug: 0 commits</title><path d="M705 195h15" stroke="#526045"/></g>
+    <g><title>19 Aug: 2 commits</title><path d="M732 195h15" stroke="#526045"/><rect x="732" y="191" width="15" height="3" fill="#c2ff4a"/></g>
+    <g><title>26 Aug: 8 commits</title><path d="M759 195h15" stroke="#526045"/><rect x="759" y="183" width="15" height="11" fill="#c2ff4a"/></g>
+    <g><title>02 Sept: 0 commits</title><path d="M786 195h15" stroke="#526045"/></g>
+    <g><title>09 Sept: 6 commits</title><path d="M813 195h15" stroke="#526045"/><rect x="813" y="186" width="15" height="8" fill="#c2ff4a"/></g>
+    <g><title>16 Sept: 0 commits</title><path d="M840 195h15" stroke="#526045"/></g>
+    <g><title>23 Sept: 1 commits</title><path d="M867 195h15" stroke="#526045"/><rect x="867" y="193" width="15" height="1" fill="#c2ff4a"/></g>
+    <g><title>30 Sept: 0 commits</title><path d="M894 195h15" stroke="#526045"/></g>
+    <g><title>07 Oct: 0 commits</title><path d="M921 195h15" stroke="#526045"/></g>
+    <g><title>14 Oct: 0 commits</title><path d="M948 195h15" stroke="#526045"/></g>
+    <g><title>21 Oct: 0 commits</title><path d="M975 195h15" stroke="#526045"/></g>
+    <g><title>28 Oct: 0 commits</title><path d="M1002 195h15" stroke="#526045"/></g>
+    <g><title>04 Nov: 0 commits</title><path d="M1029 195h15" stroke="#526045"/></g>
+    <g><title>11 Nov: 0 commits</title><path d="M1056 195h15" stroke="#526045"/></g>
+    <g><title>18 Nov: 0 commits</title><path d="M1083 195h15" stroke="#526045"/></g>
+    <g><title>25 Nov: 1 commits</title><path d="M1110 195h15" stroke="#526045"/><rect x="1110" y="193" width="15" height="1" fill="#c2ff4a"/></g>
+    <g><title>02 Dec: 4 commits</title><path d="M1137 195h15" stroke="#526045"/><rect x="1137" y="189" width="15" height="5" fill="#c2ff4a"/></g>
     <path class="scan" d="M453 83v112" stroke="#c2ff4a" opacity=".22"/>
   </g>
-  <text class="date" x="462" y="228">09 JUN</text>
-  <text class="date" x="1154" y="228" text-anchor="end">07 DEC</text>
+  <text class="date" x="462" y="228">10 JUN</text>
+  <text class="date" x="1154" y="228" text-anchor="end">08 DEC</text>
   <text class="label" x="46" y="282">PRIMARY LANGUAGES</text>
   <text class="value" x="44" y="322" clip-path="url(#languages)">JavaScript · Python · Verilog</text>
   <text class="label" x="744" y="282">LATEST RELEASE</text>
